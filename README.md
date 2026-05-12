@@ -1,4 +1,4 @@
-# Shenlong Project
+# Shenlong Jos k8s manager
 
 Welcome to the Shenlong Project! This README will guide you through the setup and usage of the project.
 
